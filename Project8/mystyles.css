@@ -1,0 +1,249 @@
+/* ===== Styles copied from AboutUs.html and Tributes.html ===== */
+body {
+	background-color: #B56D26;
+	color: #8F4D0D;
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 100%;
+}
+
+h1 {
+  color: #B56D26;
+  font-size: 200%;
+  text-align: center;
+}
+
+h2 {
+  color: #B56D26;
+  font-size: 150%;
+}
+
+p {
+  line-height: 1.5;
+}
+
+ul {
+  line-height: 1.5;
+}
+
+hr {
+  border: 1px solid #B56D26;
+  clear: both;
+}
+
+a:link {
+  color: #8F1C0D;
+}
+
+a:visited {
+  color: #B53726;
+}
+
+a:hover {
+  color: #FFE3A3;
+  background-color: #8F1C0D;
+}
+
+blockquote {
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.float-left {
+  float: left;
+  padding-right: 15px;
+  padding-bottom: 10px;
+}
+
+.float-right {
+  float: right;
+  padding-left: 15px;
+  padding-bottom: 10px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  color: #8F4D0D;
+  font-size: 110%;
+}
+
+th {
+  background-color: #8F1C0D;
+  color: #FFE3A3;
+  padding: 8px;
+}
+
+td {
+  background-color: #FFD1A3;
+  border: 1px solid #B56D26;
+  border: 8px;
+  text-align: center;
+  padding: 8px;
+}
+
+@font-face {
+  font-family: "HanSolo";
+  src: url("Fonts/HanSolov3.ttf") format("truetype");
+}
+
+caption {
+  font-family: "HanSolo", Verdana, sans-serif;
+  font-size: 150%;
+  background-color: #B56D26;
+  color: #FFE3A3;
+  border-radius: 10px;
+  padding: 8px;
+}
+
+/* ===== Home page layout ===== */
+
+/* Centered 900px container that holds header, section and footer */
+#container {
+  width: 900px;
+  margin: 0 auto;
+}
+
+/* Header: 880px wide + 10px padding on each side = 900px */
+header {
+  width: 880px;
+  height: 160px;
+  padding: 10px;
+  background-color: #FFE3A3;
+}
+
+.logo {
+  float: left;
+}
+
+.logo img {
+  border: none;
+}
+
+.banner {
+  float: left;
+  margin-left: 15px;
+  margin-top: 18px;
+}
+
+/* Navigation bar: 30% of the header, floated right */
+nav {
+  float: right;
+  width: 30%;
+}
+
+nav a {
+  display: block;
+  margin-bottom: 4px;
+  border: 2px outset #B56D26;
+  border-radius: 6px;
+  background-color: #8F1C0D;
+  color: #FFE3A3;
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 24px;
+  text-align: center;
+  text-decoration: none;
+}
+
+nav a:last-child {
+  margin-bottom: 0;
+}
+
+nav a:link,
+nav a:visited {
+  background-color: #8F1C0D;
+  color: #FFE3A3;
+}
+
+nav a:hover {
+  border: 2px inset #B56D26;
+  background-color: #FFE3A3;
+  color: #8F1C0D;
+}
+
+/* Section: 900px wide, background image repeats down the page */
+section {
+  width: 900px;
+  background-image: url('Images/2colback.jpg');
+  background-repeat: repeat-y;
+  overflow: hidden;
+}
+
+/* Article: 760px wide + 20px padding on each side = 800px */
+article {
+  width: 760px;
+  margin: 20px auto;
+  padding: 10px 20px;
+  background-color: rgba(255, 248, 230, 0.85);
+}
+
+/* Thumbnail image swap */
+#thumbs, #image {
+  width: 100%;
+  text-align: center;
+  margin: 0 auto 0 auto;
+}
+
+#thumbs {
+  margin-top: 10px;
+}
+
+#thumbs img {
+  border: solid 1px #8F4D0D;
+  margin: 5px;
+}
+
+#image {
+  height: 330px;
+}
+
+#image h3 {
+  color: #B56D26;
+}
+
+.clear {
+  clear: both;
+}
+
+/* Mini-tribute */
+.minitribute {
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.more {
+  font-weight: bold;
+}
+
+/* Footer: 880px wide + 10px padding on each side = 900px */
+footer {
+  width: 880px;
+  height: 70px;
+  padding: 10px;
+  background-color: #8F1C0D;
+  color: #FFE3A3;
+  text-align: center;
+}
+
+footer p {
+  margin: 8px 0;
+}
+
+footer a:link,
+footer a:visited {
+  color: #FFE3A3;
+}
+
+footer a:hover {
+  color: #8F1C0D;
+  background-color: #FFE3A3;
+}
+
+/* Splash page (index.html) */
+#splash {
+  width: 700px;
+  margin: 20px auto;
+  padding: 10px 20px;
+  background-color: #FFE3A3;
+  text-align: center;
+}

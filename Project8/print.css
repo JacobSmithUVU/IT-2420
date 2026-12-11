@@ -1,0 +1,233 @@
+/* ===== print.css - printer-friendly copy of mystyles.css ===== */
+body {
+	background-color: #FFFFFF;
+	color: #000000;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 100%;
+}
+
+h1 {
+  color: #000000;
+  font-size: 200%;
+  text-align: center;
+}
+
+h2 {
+  color: #000000;
+  font-size: 150%;
+}
+
+p {
+  line-height: 1.5;
+}
+
+ul {
+  line-height: 1.5;
+}
+
+hr {
+  border: 1px solid #B56D26;
+  clear: both;
+}
+
+a:link {
+  color: #000000;
+}
+
+a:visited {
+  color: #000000;
+}
+
+a:hover {
+  color: #000000;
+  background-color: #FFFFFF;
+}
+
+blockquote {
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.float-left {
+  float: left;
+  padding-right: 15px;
+  padding-bottom: 10px;
+}
+
+.float-right {
+  float: right;
+  padding-left: 15px;
+  padding-bottom: 10px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  color: #000000;
+  font-size: 110%;
+}
+
+th {
+  background-color: #FFFFFF;
+  color: #000000;
+  padding: 8px;
+}
+
+td {
+  background-color: #FFFFFF;
+  border: 1px solid #B56D26;
+  border: 8px;
+  text-align: center;
+  padding: 8px;
+}
+
+@font-face {
+  font-family: "HanSolo";
+  src: url("Fonts/HanSolov3.ttf") format("truetype");
+}
+
+caption {
+  font-family: "HanSolo", Verdana, sans-serif;
+  font-size: 150%;
+  background-color: #FFFFFF;
+  color: #000000;
+  border-radius: 10px;
+  padding: 8px;
+}
+
+/* ===== Home page layout ===== */
+
+/* Container is 100% wide for printing */
+#container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Header */
+header {
+  width: auto;
+  height: 160px;
+  padding: 10px;
+  background-color: #FFFFFF;
+}
+
+.logo {
+  float: left;
+}
+
+.logo img {
+  border: none;
+}
+
+.banner {
+  float: left;
+  margin-left: 15px;
+  margin-top: 18px;
+}
+
+/* Navigation bar is not printed */
+nav {
+  display: none;
+}
+
+nav a {
+  display: block;
+  margin-bottom: 4px;
+  border: 2px outset #B56D26;
+  border-radius: 6px;
+  background-color: #8F1C0D;
+  color: #FFE3A3;
+  font-size: 18px;
+  font-weight: bold;
+  line-height: 24px;
+  text-align: center;
+  text-decoration: none;
+}
+
+nav a:last-child {
+  margin-bottom: 0;
+}
+
+nav a:link,
+nav a:visited {
+  background-color: #8F1C0D;
+  color: #FFE3A3;
+}
+
+nav a:hover {
+  border: 2px inset #B56D26;
+  background-color: #FFE3A3;
+  color: #8F1C0D;
+}
+
+/* Section: 100% wide, no background image */
+section {
+  width: 100%;
+  background-image: none;
+  background-color: #FFFFFF;
+  overflow: hidden;
+}
+
+/* Article: 95% wide so there is still space on the edges */
+article {
+  width: 95%;
+  margin: 20px auto;
+  background-color: #FFFFFF;
+}
+
+/* Thumbnail image swap */
+#thumbs, #image {
+  width: 100%;
+  text-align: center;
+  margin: 0 auto 0 auto;
+}
+
+#thumbs {
+  margin-top: 10px;
+}
+
+#thumbs img {
+  border: solid 1px #000000;
+  margin: 5px;
+}
+
+#image {
+  height: 330px;
+}
+
+#image h3 {
+  color: #000000;
+}
+
+.clear {
+  clear: both;
+}
+
+/* Mini-tribute */
+.minitribute {
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.more {
+  font-weight: bold;
+}
+
+/* Footer is not printed */
+footer {
+  display: none;
+}
+
+footer p {
+  margin: 8px 0;
+}
+
+footer a:link,
+footer a:visited {
+  color: #FFE3A3;
+}
+
+footer a:hover {
+  color: #8F1C0D;
+  background-color: #FFE3A3;
+}
